@@ -1,4 +1,5 @@
-# EAS
+# AES (Air Emergency System)
+
 The incredible pollution monitoring system.
 
 Portable system for real-time monitoring of **PM1**, **PM2.5**, and **PM10** in areas affected by wildfires, collapses, or disasters. Built for rapid field deployment without fixed infrastructure.
